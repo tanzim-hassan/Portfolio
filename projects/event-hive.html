@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Tanzim Hassan, full-stack developer and AI enthusiast from Dhaka.">
+<title>EventHive | Tanzim Hassan</title>
+<link rel="stylesheet" href="../assets/vendor/fa/css/all.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="brand">Tanzim<span class="accent">.</span></a>
+    <ul class="nav-links" id="navLinks"><li><a href="../index.html#home">Home</a></li><li><a href="../index.html#about">About</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#education">Education</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#blog">Blog</a></li><li><a href="../index.html#terminal">Terminal</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+    <div class="nav-cta">
+      <a href="#" class="btn btn-ghost resume-link"><i class="fa-solid fa-download"></i> Resume</a>
+      <button class="hamburger" id="burger" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="detail"><div class="wrap narrow">
+<a class="back" href="../index.html#projects"><i class="fa-solid fa-arrow-left"></i> All projects</a>
+<div class="eyebrow">Backend API</div><h1>EventHive</h1>
+<div class="thumb big"><i class="fa-solid fa-ticket"></i></div>
+<div class="actions"><a class="btn btn-ghost" href="https://event-hive-platform.vercel.app" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live API</a><a class="btn btn-ghost" href="https://github.com/tanzim-hassan/Event_Hive_Platform" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a></div>
+<div class="info-card"><h3>Main technology stack</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">Express 5</span><span class="tag">PostgreSQL</span><span class="tag">JWT</span><span class="tag">Zod</span><span class="tag">bcrypt</span><span class="tag">Vercel</span></div></div>
+<div class="info-card"><h3>Description</h3><p>A modular REST API for community events and ticket booking. Organizers create and manage their own events, and attendees search events, book tickets and cancel bookings. Seat counts and prices are calculated on the server.</p></div>
+<div class="info-card"><h3>Challenges faced</h3><p>Keeping seat counts correct. Seats are reduced only if enough are still available, which prevents overselling. Cancelling a booking restores the seats inside a database transaction, and organizers cannot set total seats below the number already sold.</p></div>
+<div class="info-card"><h3>Improvements and future plans</h3><p>Put booking creation in a single database transaction, add pagination to the event list, write automated tests and build a web frontend.</p></div>
+</div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p>© <span class="year"></span> Tanzim Hassan. Jatrabari, Dhaka.</p>
+    <div class="foot-social">
+      <a href="https://github.com/tanzim-hassan" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/tanjim-hasan-dev/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:ttanjim.hasan01@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<a href="#" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+<script src="../assets/main.js" data-root="../"></script>
+</body>
+</html>
